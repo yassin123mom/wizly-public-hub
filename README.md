@@ -24,7 +24,7 @@ Wizly is a **terminal-first AI tool** that helps coders refine their prompts, as
 
 Key Features:  
 - Terminal-based CLI (no UI required)  
-- Auth via GitHub on wizly.sh  
+- Auth via API token
 - Automatic API token generation  
 - Prompt refinement with detailed questioning  
 
